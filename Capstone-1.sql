@@ -247,7 +247,12 @@ DENSE_RANK() over (order by Total_Value_USD desc) as Dense_ranking
 FROM [Capstone_Projects].[dbo].[India_Germany]
 
 
+--10.---------------************* SUB QUARIES *************---------------------
+ SELECT * FROM [Capstone_Projects].[dbo].[India_Germany]
 
+ --Display the details where the Total_Value_USD is greater than its AVERAGE 
+ SELECT Trade_ID,Trade_Date,Trade_Type,Total_Value_USD FROM [Capstone_Projects].[dbo].[India_Germany] WHERE Total_Value_USD > (SELECT AVG(Total_Value_USD)   FROM [Capstone_Projects].[dbo].[India_Germany])
+ 
 
 --10.-------------------*************** DATE FUNCTIONS *******************--------------------
 SELECT * FROM [Capstone_Projects].[dbo].[India_USA]
