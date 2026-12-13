@@ -1,0 +1,121 @@
+Trade_ID,Trade_Date,Product_ID,Product_Name,Product_Category,Trade_Type,Partner_Country,Quantity,Unit,Unit_Price_USD,Total_Value_USD,Transport_Mode,Indian_Port,Indian_State,Customs_Duty_USD
+UAE0001,2025-06-18,P004,Textiles,Textiles,Import,United Arab Emirates,508,Kg,12.32,6258.56,Sea,Kochi,Maharashtra,442.87
+UAE0002,2025-04-30,P003,Rice,Agriculture,Import,United Arab Emirates,749,Ton,547.84,410332.16,Sea,Mumbai,Gujarat,34541.73
+UAE0003,2025-03-11,P008,Automobiles,Automotive,Export,United Arab Emirates,316,Unit,13348.63,4218167.08,Sea,Mumbai,Gujarat,182833.96
+UAE0004,2025-09-09,P002,Pharmaceuticals,Healthcare,Import,United Arab Emirates,725,Kg,34.18,24780.5,Sea,Mumbai,Gujarat,2442.29
+UAE0005,2025-04-29,P006,Machinery,Engineering,Import,United Arab Emirates,566,Unit,3504.41,1983496.06,Sea,Mumbai,Gujarat,188651.18
+UAE0006,2025-09-24,P007,Electronic Components,Electronics,Import,United Arab Emirates,323,Unit,69.12,22325.76,Air,Mumbai,Maharashtra,2095.76
+UAE0007,2025-10-09,P019,Fertilizers,Agriculture,Export,United Arab Emirates,507,Ton,359.5,182266.5,Air,JNPT,Maharashtra,6524.92
+UAE0008,2025-10-11,P017,Leather Goods,Fashion,Import,United Arab Emirates,836,Unit,45.11,37711.96,Land,JNPT,Maharashtra,2077.46
+UAE0009,2025-04-14,P018,Auto Components,Automotive,Import,United Arab Emirates,276,Unit,159.78,44099.28,Land,Mundra,Kerala,3261.76
+UAE0010,2025-04-08,P013,Cotton,Textiles,Import,United Arab Emirates,311,Ton,2032.54,632119.94,Sea,Kochi,Maharashtra,67344.45
+UAE0011,2025-11-26,P020,IT Hardware,Technology,Import,United Arab Emirates,747,Unit,672.56,502402.32,Sea,Mundra,Gujarat,53715.23
+UAE0012,2025-01-21,P002,Pharmaceuticals,Healthcare,Import,United Arab Emirates,398,Kg,23.42,9321.16,Land,JNPT,Kerala,1030.41
+UAE0013,2025-04-15,P005,Gems and Jewellery,Gems,Export,United Arab Emirates,832,Kg,2001.66,1665381.12,Sea,JNPT,Kerala,108090.73
+UAE0014,2025-09-12,P010,Iron and Steel,Metals,Export,United Arab Emirates,872,Ton,862.72,752291.84,Sea,JNPT,Gujarat,85351.42
+UAE0015,2025-12-21,P012,Coffee,Agriculture,Export,United Arab Emirates,582,Kg,7.39,4300.98,Land,Kochi,Kerala,247.34
+UAE0016,2025-04-11,P011,Tea,Agriculture,Export,United Arab Emirates,780,Kg,6.74,5257.2,Air,Mundra,Maharashtra,354.73
+UAE0017,2025-04-30,P003,Rice,Agriculture,Export,United Arab Emirates,750,Ton,503.94,377955.0,Land,JNPT,Kerala,41043.39
+UAE0018,2025-10-20,P011,Tea,Agriculture,Export,United Arab Emirates,704,Kg,6.65,4681.6,Sea,Mundra,Kerala,472.67
+UAE0019,2025-11-20,P015,Medical Devices,Healthcare,Import,United Arab Emirates,420,Unit,281.73,118326.6,Sea,JNPT,Maharashtra,7903.78
+UAE0020,2025-05-07,P003,Rice,Agriculture,Export,United Arab Emirates,521,Ton,494.62,257697.02,Air,Mundra,Maharashtra,30412.08
+UAE0021,2025-04-22,P012,Coffee,Agriculture,Export,United Arab Emirates,832,Kg,8.81,7329.92,Land,JNPT,Kerala,618.02
+UAE0022,2025-03-04,P012,Coffee,Agriculture,Export,United Arab Emirates,598,Kg,7.55,4514.9,Sea,JNPT,Maharashtra,307.99
+UAE0023,2025-03-26,P012,Coffee,Agriculture,Import,United Arab Emirates,913,Kg,10.77,9833.01,Sea,Mumbai,Gujarat,566.9
+UAE0024,2025-09-02,P014,Solar Equipment,Energy,Export,United Arab Emirates,66,Unit,2668.42,176115.72,Sea,Mumbai,Kerala,5104.39
+UAE0025,2025-01-18,P016,Plastic Products,Materials,Import,United Arab Emirates,855,Ton,934.19,798732.45,Sea,Mumbai,Kerala,35294.77
+UAE0026,2025-07-26,P006,Machinery,Engineering,Import,United Arab Emirates,721,Unit,4833.01,3484600.21,Sea,Kochi,Maharashtra,301240.42
+UAE0027,2025-07-05,P004,Textiles,Textiles,Import,United Arab Emirates,271,Kg,14.28,3869.88,Air,Mumbai,Maharashtra,149.99
+UAE0028,2025-12-20,P017,Leather Goods,Fashion,Export,United Arab Emirates,675,Unit,54.64,36882.0,Sea,Mumbai,Maharashtra,4247.85
+UAE0029,2025-09-12,P012,Coffee,Agriculture,Export,United Arab Emirates,406,Kg,8.8,3572.8,Air,Mumbai,Gujarat,412.97
+UAE0030,2025-06-02,P016,Plastic Products,Materials,Import,United Arab Emirates,913,Ton,806.86,736663.18,Sea,Mundra,Maharashtra,83968.53
+UAE0031,2025-05-26,P017,Leather Goods,Fashion,Import,United Arab Emirates,112,Unit,48.49,5430.88,Sea,Kochi,Gujarat,213.58
+UAE0032,2025-04-21,P020,IT Hardware,Technology,Export,United Arab Emirates,76,Unit,740.2,56255.2,Sea,Mumbai,Gujarat,2294.09
+UAE0033,2025-08-06,P001,Petroleum Products,Energy,Export,United Arab Emirates,620,Barrel,737.13,457020.6,Sea,Mumbai,Kerala,27042.56
+UAE0034,2025-06-19,P008,Automobiles,Automotive,Import,United Arab Emirates,546,Unit,17966.1,9809490.6,Sea,Mumbai,Gujarat,722469.76
+UAE0035,2025-10-21,P010,Iron and Steel,Metals,Export,United Arab Emirates,110,Ton,708.14,77895.4,Sea,JNPT,Maharashtra,9242.63
+UAE0036,2025-02-14,P016,Plastic Products,Materials,Export,United Arab Emirates,783,Ton,1236.56,968226.48,Sea,Kochi,Kerala,42492.08
+UAE0037,2025-11-02,P012,Coffee,Agriculture,Export,United Arab Emirates,477,Kg,11.59,5528.43,Sea,JNPT,Maharashtra,265.69
+UAE0038,2025-08-14,P008,Automobiles,Automotive,Import,United Arab Emirates,785,Unit,14650.81,11500885.85,Sea,Mundra,Maharashtra,446275.86
+UAE0039,2025-01-06,P017,Leather Goods,Fashion,Export,United Arab Emirates,801,Unit,52.91,42380.91,Sea,Kochi,Maharashtra,3426.29
+UAE0040,2025-07-17,P016,Plastic Products,Materials,Import,United Arab Emirates,931,Ton,930.5,866295.5,Sea,Mundra,Kerala,41171.7
+UAE0041,2025-12-24,P019,Fertilizers,Agriculture,Export,United Arab Emirates,670,Ton,477.82,320139.4,Air,Kochi,Maharashtra,23215.57
+UAE0042,2025-09-23,P017,Leather Goods,Fashion,Import,United Arab Emirates,826,Unit,37.56,31024.56,Air,JNPT,Kerala,1497.15
+UAE0043,2025-08-06,P011,Tea,Agriculture,Import,United Arab Emirates,435,Kg,5.24,2279.4,Air,Mundra,Kerala,60.31
+UAE0044,2025-01-02,P017,Leather Goods,Fashion,Export,United Arab Emirates,917,Unit,44.44,40751.48,Sea,Kochi,Kerala,2686.85
+UAE0045,2025-11-23,P001,Petroleum Products,Energy,Import,United Arab Emirates,31,Barrel,656.84,20362.04,Sea,JNPT,Maharashtra,1613.44
+UAE0046,2025-09-14,P003,Rice,Agriculture,Export,United Arab Emirates,395,Ton,661.37,261241.15,Air,Mundra,Maharashtra,29357.46
+UAE0047,2025-03-14,P009,Organic Chemicals,Chemicals,Export,United Arab Emirates,424,Kg,17.84,7564.16,Sea,Mumbai,Gujarat,295.23
+UAE0048,2025-03-06,P013,Cotton,Textiles,Import,United Arab Emirates,202,Ton,2084.04,420976.08,Air,Mundra,Kerala,43304.5
+UAE0049,2025-05-17,P020,IT Hardware,Technology,Import,United Arab Emirates,934,Unit,732.81,684444.54,Air,Mumbai,Kerala,52846.94
+UAE0050,2025-12-29,P009,Organic Chemicals,Chemicals,Import,United Arab Emirates,889,Kg,19.83,17628.87,Air,Mundra,Gujarat,802.25
+UAE0051,2025-11-08,P018,Auto Components,Automotive,Import,United Arab Emirates,685,Unit,243.98,167126.3,Sea,Mumbai,Maharashtra,18456.34
+UAE0052,2025-01-12,P010,Iron and Steel,Metals,Import,United Arab Emirates,899,Ton,850.35,764464.65,Air,Mundra,Kerala,65447.54
+UAE0053,2025-04-16,P001,Petroleum Products,Energy,Export,United Arab Emirates,507,Barrel,672.9,341160.3,Sea,JNPT,Kerala,36858.98
+UAE0054,2025-02-14,P010,Iron and Steel,Metals,Import,United Arab Emirates,267,Ton,819.05,218686.35,Air,Mumbai,Maharashtra,12791.97
+UAE0055,2025-06-11,P009,Organic Chemicals,Chemicals,Export,United Arab Emirates,942,Kg,14.84,13979.28,Sea,Mumbai,Maharashtra,398.5
+UAE0056,2025-03-24,P013,Cotton,Textiles,Export,United Arab Emirates,432,Ton,1598.68,690629.76,Land,Mumbai,Kerala,46533.09
+UAE0057,2025-10-13,P008,Automobiles,Automotive,Import,United Arab Emirates,49,Unit,17348.24,850063.76,Air,Kochi,Gujarat,63162.13
+UAE0058,2025-12-30,P019,Fertilizers,Agriculture,Export,United Arab Emirates,736,Ton,430.19,316619.84,Air,Mumbai,Kerala,16328.08
+UAE0059,2025-03-25,P012,Coffee,Agriculture,Export,United Arab Emirates,775,Kg,9.98,7734.5,Sea,Mundra,Gujarat,867.33
+UAE0060,2025-02-19,P015,Medical Devices,Healthcare,Export,United Arab Emirates,380,Unit,332.77,126452.6,Sea,JNPT,Maharashtra,4270.83
+UAE0061,2025-07-07,P010,Iron and Steel,Metals,Export,United Arab Emirates,494,Ton,632.89,312647.66,Sea,Mumbai,Gujarat,13948.9
+UAE0062,2025-09-22,P005,Gems and Jewellery,Gems,Export,United Arab Emirates,146,Kg,1968.98,287471.08,Air,Mumbai,Gujarat,23717.57
+UAE0063,2025-02-18,P014,Solar Equipment,Energy,Import,United Arab Emirates,135,Unit,2668.18,360204.3,Sea,Kochi,Gujarat,24831.97
+UAE0064,2025-02-23,P019,Fertilizers,Agriculture,Export,United Arab Emirates,14,Ton,421.98,5907.72,Air,Kochi,Gujarat,195.89
+UAE0065,2025-12-12,P001,Petroleum Products,Energy,Export,United Arab Emirates,832,Barrel,801.68,666997.76,Air,Kochi,Maharashtra,38092.91
+UAE0066,2025-10-02,P019,Fertilizers,Agriculture,Export,United Arab Emirates,91,Ton,405.24,36876.84,Sea,JNPT,Kerala,1694.84
+UAE0067,2025-03-02,P001,Petroleum Products,Energy,Export,United Arab Emirates,354,Barrel,692.32,245081.28,Sea,Kochi,Gujarat,18550.69
+UAE0068,2025-07-22,P003,Rice,Agriculture,Import,United Arab Emirates,55,Ton,431.45,23729.75,Air,JNPT,Kerala,2461.63
+UAE0069,2025-05-01,P019,Fertilizers,Agriculture,Export,United Arab Emirates,701,Ton,481.6,337601.6,Air,Mumbai,Gujarat,30571.41
+UAE0070,2025-09-08,P016,Plastic Products,Materials,Export,United Arab Emirates,238,Ton,868.05,206595.9,Sea,JNPT,Maharashtra,7040.58
+UAE0071,2025-06-21,P001,Petroleum Products,Energy,Import,United Arab Emirates,663,Barrel,643.31,426514.53,Land,Mumbai,Maharashtra,16421.7
+UAE0072,2025-02-28,P007,Electronic Components,Electronics,Import,United Arab Emirates,139,Unit,82.28,11436.92,Sea,JNPT,Maharashtra,947.68
+UAE0073,2025-09-14,P015,Medical Devices,Healthcare,Import,United Arab Emirates,737,Unit,284.7,209823.9,Air,Mumbai,Maharashtra,16879.64
+UAE0074,2025-01-21,P002,Pharmaceuticals,Healthcare,Import,United Arab Emirates,579,Kg,24.45,14156.55,Air,Mundra,Maharashtra,418.94
+UAE0075,2025-01-07,P001,Petroleum Products,Energy,Export,United Arab Emirates,483,Barrel,590.59,285254.97,Sea,JNPT,Maharashtra,15048.4
+UAE0076,2025-09-12,P012,Coffee,Agriculture,Export,United Arab Emirates,582,Kg,8.66,5040.12,Sea,Mundra,Maharashtra,355.45
+UAE0077,2025-09-24,P005,Gems and Jewellery,Gems,Export,United Arab Emirates,46,Kg,1744.67,80254.82,Sea,Mundra,Maharashtra,4583.45
+UAE0078,2025-04-23,P014,Solar Equipment,Energy,Export,United Arab Emirates,614,Unit,2615.53,1605935.42,Sea,Mumbai,Kerala,49884.07
+UAE0079,2025-02-06,P004,Textiles,Textiles,Import,United Arab Emirates,836,Kg,9.98,8343.28,Sea,Kochi,Gujarat,776.2
+UAE0080,2025-03-18,P009,Organic Chemicals,Chemicals,Import,United Arab Emirates,596,Kg,15.54,9261.84,Sea,Mundra,Gujarat,1046.34
+UAE0081,2025-05-24,P009,Organic Chemicals,Chemicals,Import,United Arab Emirates,280,Kg,20.77,5815.6,Land,Mundra,Gujarat,501.56
+UAE0082,2025-07-13,P003,Rice,Agriculture,Import,United Arab Emirates,693,Ton,452.91,313866.63,Sea,Mumbai,Gujarat,29032.26
+UAE0083,2025-07-05,P008,Automobiles,Automotive,Import,United Arab Emirates,242,Unit,14765.94,3573357.48,Sea,Mumbai,Kerala,261245.5
+UAE0084,2025-09-08,P017,Leather Goods,Fashion,Export,United Arab Emirates,588,Unit,46.86,27553.68,Air,JNPT,Kerala,1394.87
+UAE0085,2025-11-16,P017,Leather Goods,Fashion,Export,United Arab Emirates,569,Unit,37.44,21303.36,Sea,Mumbai,Maharashtra,665.87
+UAE0086,2025-07-19,P009,Organic Chemicals,Chemicals,Import,United Arab Emirates,713,Kg,19.19,13682.47,Air,Mundra,Maharashtra,1199.27
+UAE0087,2025-07-04,P019,Fertilizers,Agriculture,Import,United Arab Emirates,805,Ton,486.78,391857.9,Sea,JNPT,Gujarat,45132.15
+UAE0088,2025-08-06,P018,Auto Components,Automotive,Export,United Arab Emirates,162,Unit,154.31,24998.22,Sea,Mundra,Maharashtra,2954.49
+UAE0089,2025-08-08,P014,Solar Equipment,Energy,Import,United Arab Emirates,314,Unit,2070.85,650246.9,Land,Mundra,Gujarat,69171.86
+UAE0090,2025-01-25,P008,Automobiles,Automotive,Export,United Arab Emirates,119,Unit,14724.18,1752177.42,Sea,Kochi,Kerala,56309.96
+UAE0091,2025-12-07,P018,Auto Components,Automotive,Import,United Arab Emirates,648,Unit,220.37,142799.76,Land,Kochi,Maharashtra,16977.1
+UAE0092,2025-09-16,P015,Medical Devices,Healthcare,Import,United Arab Emirates,57,Unit,381.05,21719.85,Sea,Kochi,Kerala,2438.66
+UAE0093,2025-11-07,P004,Textiles,Textiles,Export,United Arab Emirates,867,Kg,13.17,11418.39,Sea,JNPT,Kerala,1073.24
+UAE0094,2025-05-31,P008,Automobiles,Automotive,Import,United Arab Emirates,171,Unit,16707.25,2856939.75,Sea,JNPT,Gujarat,111673.31
+UAE0095,2025-12-13,P020,IT Hardware,Technology,Import,United Arab Emirates,277,Unit,747.37,207021.49,Sea,Mumbai,Kerala,8230.35
+UAE0096,2025-01-04,P005,Gems and Jewellery,Gems,Export,United Arab Emirates,733,Kg,1634.79,1198301.07,Sea,Kochi,Kerala,29971.61
+UAE0097,2025-08-16,P004,Textiles,Textiles,Import,United Arab Emirates,267,Kg,11.22,2995.74,Air,JNPT,Gujarat,164.88
+UAE0098,2025-08-28,P019,Fertilizers,Agriculture,Import,United Arab Emirates,148,Ton,419.77,62125.96,Air,Mundra,Kerala,2779.58
+UAE0099,2025-11-08,P017,Leather Goods,Fashion,Export,United Arab Emirates,543,Unit,47.46,25770.78,Sea,Mundra,Gujarat,2854.37
+UAE0100,2025-04-27,P019,Fertilizers,Agriculture,Import,United Arab Emirates,508,Ton,410.14,208351.12,Sea,JNPT,Maharashtra,10529.38
+UAE0101,2025-08-12,P001,Petroleum Products,Energy,Import,United Arab Emirates,119,Barrel,551.77,65660.63,Sea,Mumbai,Gujarat,6212.35
+UAE0102,2025-08-18,P014,Solar Equipment,Energy,Import,United Arab Emirates,508,Unit,2034.18,1033363.44,Land,Mundra,Gujarat,119290.49
+UAE0103,2025-11-19,P016,Plastic Products,Materials,Import,United Arab Emirates,205,Ton,1227.65,251668.25,Air,Kochi,Gujarat,19214.52
+UAE0104,2025-01-05,P015,Medical Devices,Healthcare,Export,United Arab Emirates,511,Unit,296.98,151756.78,Sea,Mundra,Maharashtra,17064.53
+UAE0105,2025-03-16,P012,Coffee,Agriculture,Export,United Arab Emirates,847,Kg,8.56,7250.32,Air,Mundra,Maharashtra,841.0
+UAE0106,2025-09-01,P012,Coffee,Agriculture,Import,United Arab Emirates,881,Kg,9.12,8034.72,Air,JNPT,Gujarat,311.31
+UAE0107,2025-05-11,P005,Gems and Jewellery,Gems,Export,United Arab Emirates,103,Kg,2181.09,224652.27,Air,JNPT,Kerala,9895.49
+UAE0108,2025-07-09,P008,Automobiles,Automotive,Import,United Arab Emirates,45,Unit,18246.28,821082.6,Sea,Mumbai,Kerala,78740.75
+UAE0109,2025-01-27,P006,Machinery,Engineering,Import,United Arab Emirates,304,Unit,3881.07,1179845.28,Sea,Mundra,Gujarat,41760.98
+UAE0110,2025-04-20,P009,Organic Chemicals,Chemicals,Export,United Arab Emirates,17,Kg,16.52,280.84,Sea,Mumbai,Maharashtra,12.6
+UAE0111,2025-06-09,P011,Tea,Agriculture,Import,United Arab Emirates,801,Kg,6.14,4918.14,Sea,Mumbai,Gujarat,588.43
+UAE0112,2025-11-07,P017,Leather Goods,Fashion,Export,United Arab Emirates,210,Unit,40.68,8542.8,Sea,Kochi,Maharashtra,578.67
+UAE0113,2025-05-12,P019,Fertilizers,Agriculture,Import,United Arab Emirates,799,Ton,451.95,361108.05,Sea,Kochi,Gujarat,17082.07
+UAE0114,2025-01-13,P014,Solar Equipment,Energy,Export,United Arab Emirates,326,Unit,1731.21,564374.46,Sea,Mumbai,Maharashtra,22803.96
+UAE0115,2025-08-10,P020,IT Hardware,Technology,Import,United Arab Emirates,553,Unit,540.3,298785.9,Sea,Kochi,Kerala,16785.38
+UAE0116,2025-08-25,P011,Tea,Agriculture,Import,United Arab Emirates,581,Kg,7.66,4450.46,Sea,Kochi,Maharashtra,284.42
+UAE0117,2025-06-28,P017,Leather Goods,Fashion,Import,United Arab Emirates,223,Unit,52.39,11682.97,Sea,JNPT,Kerala,659.93
+UAE0118,2025-11-06,P002,Pharmaceuticals,Healthcare,Export,United Arab Emirates,428,Kg,23.68,10135.04,Air,Kochi,Kerala,841.07
+UAE0119,2025-07-10,P010,Iron and Steel,Metals,Import,United Arab Emirates,232,Ton,851.17,197471.44,Air,JNPT,Gujarat,7497.9
+UAE0120,2025-03-01,P019,Fertilizers,Agriculture,Import,United Arab Emirates,573,Ton,427.86,245163.78,Air,JNPT,Kerala,26393.3

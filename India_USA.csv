@@ -1,0 +1,121 @@
+Trade_ID,Trade_Date,Product_ID,Product_Name,Product_Category,Trade_Type,Partner_Country,Quantity,Unit,Unit_Price_USD,Total_Value_USD,Transport_Mode,Indian_Port,Indian_State,Customs_Duty_USD
+USA0001,2025-06-28,P005,Gems and Jewellery,Gems,Export,United States,66,Kg,1981.38,130771.08,Land,Mumbai,Tamil Nadu,7146.0
+USA0002,2025-11-29,P001,Petroleum Products,Energy,Import,United States,109,Barrel,915.83,99825.47,Air,JNPT,Karnataka,5008.12
+USA0003,2025-02-07,P019,Fertilizers,Agriculture,Import,United States,645,Ton,562.68,362928.6,Sea,JNPT,Tamil Nadu,15499.54
+USA0004,2025-10-29,P007,Electronic Components,Electronics,Export,United States,818,Unit,82.51,67493.18,Air,JNPT,Gujarat,5312.42
+USA0005,2025-08-18,P003,Rice,Agriculture,Import,United States,910,Ton,666.95,606924.5,Sea,Chennai,Gujarat,17600.84
+USA0006,2025-08-01,P012,Coffee,Agriculture,Export,United States,482,Kg,10.99,5297.18,Air,Chennai,Maharashtra,553.88
+USA0007,2025-02-02,P008,Automobiles,Automotive,Export,United States,727,Unit,21143.32,15371193.64,Air,Mundra,Karnataka,1293290.8
+USA0008,2025-06-21,P005,Gems and Jewellery,Gems,Export,United States,630,Kg,2107.71,1327857.3,Air,Chennai,Maharashtra,98596.23
+USA0009,2025-03-10,P007,Electronic Components,Electronics,Export,United States,852,Unit,112.88,96173.76,Sea,JNPT,Maharashtra,6351.34
+USA0010,2025-05-04,P009,Organic Chemicals,Chemicals,Import,United States,720,Kg,19.28,13881.6,Sea,Mundra,Karnataka,1250.68
+USA0011,2025-09-08,P016,Plastic Products,Materials,Import,United States,501,Ton,1117.07,559652.07,Sea,Mundra,Karnataka,43489.92
+USA0012,2025-10-21,P011,Tea,Agriculture,Import,United States,586,Kg,5.54,3246.44,Sea,Mundra,Gujarat,109.25
+USA0013,2025-04-12,P012,Coffee,Agriculture,Import,United States,166,Kg,9.97,1655.02,Sea,JNPT,Tamil Nadu,46.58
+USA0014,2025-11-10,P011,Tea,Agriculture,Import,United States,327,Kg,5.95,1945.65,Sea,Mumbai,Tamil Nadu,88.48
+USA0015,2025-02-03,P007,Electronic Components,Electronics,Import,United States,71,Unit,87.08,6182.68,Sea,Mundra,Tamil Nadu,167.83
+USA0016,2025-04-12,P006,Machinery,Engineering,Export,United States,653,Unit,5162.67,3371223.51,Land,Mundra,Karnataka,309977.49
+USA0017,2025-10-05,P009,Organic Chemicals,Chemicals,Import,United States,434,Kg,25.64,11127.76,Sea,Mumbai,Tamil Nadu,1107.17
+USA0018,2025-09-13,P013,Cotton,Textiles,Export,United States,327,Ton,2018.86,660167.22,Sea,Mumbai,Karnataka,27944.29
+USA0019,2025-02-19,P011,Tea,Agriculture,Import,United States,850,Kg,8.04,6834.0,Sea,Chennai,Tamil Nadu,510.93
+USA0020,2025-08-06,P002,Pharmaceuticals,Healthcare,Export,United States,315,Kg,26.09,8218.35,Sea,Mundra,Karnataka,664.83
+USA0021,2025-10-21,P011,Tea,Agriculture,Export,United States,353,Kg,6.41,2262.73,Sea,JNPT,Karnataka,160.73
+USA0022,2025-12-23,P003,Rice,Agriculture,Import,United States,161,Ton,576.06,92745.66,Sea,Mundra,Tamil Nadu,7916.32
+USA0023,2025-05-30,P007,Electronic Components,Electronics,Export,United States,285,Unit,115.16,32820.6,Sea,Chennai,Gujarat,2864.23
+USA0024,2025-01-28,P008,Automobiles,Automotive,Import,United States,735,Unit,19700.58,14479926.3,Sea,Chennai,Maharashtra,1670841.14
+USA0025,2025-04-01,P015,Medical Devices,Healthcare,Import,United States,482,Unit,375.9,181183.8,Sea,Mundra,Tamil Nadu,10087.84
+USA0026,2025-05-28,P001,Petroleum Products,Energy,Import,United States,65,Barrel,863.61,56134.65,Land,Chennai,Maharashtra,3012.62
+USA0027,2025-06-23,P013,Cotton,Textiles,Export,United States,548,Ton,2040.92,1118424.16,Sea,Mumbai,Maharashtra,99285.81
+USA0028,2025-04-03,P008,Automobiles,Automotive,Export,United States,440,Unit,20045.43,8819989.2,Sea,Chennai,Maharashtra,534895.88
+USA0029,2025-10-09,P004,Textiles,Textiles,Export,United States,324,Kg,11.22,3635.28,Sea,Mumbai,Maharashtra,134.24
+USA0030,2025-01-11,P019,Fertilizers,Agriculture,Import,United States,529,Ton,485.15,256644.35,Sea,Mundra,Karnataka,16198.61
+USA0031,2025-02-20,P012,Coffee,Agriculture,Import,United States,719,Kg,11.77,8462.63,Sea,Mumbai,Gujarat,873.92
+USA0032,2025-01-23,P003,Rice,Agriculture,Export,United States,640,Ton,585.54,374745.6,Sea,JNPT,Karnataka,35792.41
+USA0033,2025-02-28,P015,Medical Devices,Healthcare,Import,United States,580,Unit,427.59,248002.2,Sea,JNPT,Gujarat,23271.19
+USA0034,2025-08-05,P014,Solar Equipment,Energy,Import,United States,572,Unit,2728.71,1560822.12,Air,Chennai,Maharashtra,155102.88
+USA0035,2025-09-24,P005,Gems and Jewellery,Gems,Export,United States,684,Kg,1929.47,1319757.48,Land,Mumbai,Tamil Nadu,37307.7
+USA0036,2025-02-22,P001,Petroleum Products,Energy,Import,United States,851,Barrel,747.0,635697.0,Land,Chennai,Maharashtra,70364.6
+USA0037,2025-05-14,P019,Fertilizers,Agriculture,Import,United States,136,Ton,487.07,66241.52,Sea,Chennai,Karnataka,2287.5
+USA0038,2025-11-14,P015,Medical Devices,Healthcare,Export,United States,643,Unit,361.31,232322.33,Air,Mundra,Maharashtra,11919.02
+USA0039,2025-09-18,P011,Tea,Agriculture,Import,United States,568,Kg,6.53,3709.04,Sea,Mundra,Gujarat,202.95
+USA0040,2025-04-20,P008,Automobiles,Automotive,Export,United States,245,Unit,15954.39,3908825.55,Sea,Mumbai,Tamil Nadu,430301.35
+USA0041,2025-04-08,P001,Petroleum Products,Energy,Import,United States,944,Barrel,686.82,648358.08,Air,Mumbai,Karnataka,63117.36
+USA0042,2025-10-31,P018,Auto Components,Automotive,Export,United States,867,Unit,212.95,184627.65,Air,Chennai,Gujarat,18321.08
+USA0043,2025-11-01,P018,Auto Components,Automotive,Import,United States,51,Unit,200.74,10237.74,Sea,Mumbai,Tamil Nadu,825.82
+USA0044,2025-09-20,P018,Auto Components,Automotive,Import,United States,689,Unit,273.13,188186.57,Sea,JNPT,Tamil Nadu,10020.81
+USA0045,2025-04-16,P020,IT Hardware,Technology,Export,United States,389,Unit,617.58,240238.62,Sea,JNPT,Maharashtra,16895.25
+USA0046,2025-04-11,P012,Coffee,Agriculture,Export,United States,39,Kg,12.38,482.82,Air,Mumbai,Tamil Nadu,23.85
+USA0047,2025-05-08,P002,Pharmaceuticals,Healthcare,Export,United States,322,Kg,37.43,12052.46,Sea,Mundra,Karnataka,1073.01
+USA0048,2025-04-01,P005,Gems and Jewellery,Gems,Export,United States,875,Kg,2064.66,1806577.5,Land,Chennai,Karnataka,90583.47
+USA0049,2025-11-11,P017,Leather Goods,Fashion,Import,United States,581,Unit,57.97,33680.57,Sea,JNPT,Karnataka,859.97
+USA0050,2025-08-16,P006,Machinery,Engineering,Import,United States,383,Unit,5925.98,2269650.34,Sea,Mundra,Gujarat,254237.61
+USA0051,2025-06-11,P009,Organic Chemicals,Chemicals,Import,United States,232,Kg,23.16,5373.12,Sea,Mundra,Maharashtra,397.47
+USA0052,2025-07-24,P019,Fertilizers,Agriculture,Import,United States,194,Ton,449.8,87261.2,Air,Mumbai,Tamil Nadu,3304.9
+USA0053,2025-02-21,P007,Electronic Components,Electronics,Export,United States,280,Unit,83.31,23326.8,Sea,Mundra,Gujarat,921.42
+USA0054,2025-09-08,P014,Solar Equipment,Energy,Import,United States,491,Unit,2342.2,1150020.2,Air,JNPT,Maharashtra,37919.9
+USA0055,2025-08-16,P004,Textiles,Textiles,Import,United States,303,Kg,11.69,3542.07,Air,Mundra,Gujarat,115.92
+USA0056,2025-12-07,P016,Plastic Products,Materials,Import,United States,326,Ton,1381.41,450339.66,Sea,Mundra,Tamil Nadu,27738.92
+USA0057,2025-02-27,P001,Petroleum Products,Energy,Import,United States,149,Barrel,611.78,91155.22,Sea,JNPT,Maharashtra,6017.95
+USA0058,2025-02-28,P011,Tea,Agriculture,Export,United States,388,Kg,6.84,2653.92,Sea,Mumbai,Gujarat,174.57
+USA0059,2025-01-21,P007,Electronic Components,Electronics,Import,United States,587,Unit,119.96,70416.52,Air,JNPT,Karnataka,6424.91
+USA0060,2025-09-04,P004,Textiles,Textiles,Import,United States,507,Kg,12.35,6261.45,Sea,JNPT,Maharashtra,183.48
+USA0061,2025-05-01,P009,Organic Chemicals,Chemicals,Import,United States,823,Kg,23.61,19431.03,Sea,Mumbai,Tamil Nadu,1957.33
+USA0062,2025-05-04,P003,Rice,Agriculture,Export,United States,555,Ton,550.79,305688.45,Sea,Mundra,Gujarat,11737.25
+USA0063,2025-07-05,P017,Leather Goods,Fashion,Import,United States,10,Unit,57.58,575.8,Air,Chennai,Karnataka,17.11
+USA0064,2025-06-30,P020,IT Hardware,Technology,Export,United States,35,Unit,792.83,27749.05,Sea,Mundra,Tamil Nadu,2773.8
+USA0065,2025-01-24,P003,Rice,Agriculture,Import,United States,947,Ton,492.5,466397.5,Air,Mumbai,Tamil Nadu,43967.65
+USA0066,2025-01-28,P007,Electronic Components,Electronics,Export,United States,110,Unit,105.47,11601.7,Sea,JNPT,Karnataka,1286.26
+USA0067,2025-01-26,P006,Machinery,Engineering,Export,United States,592,Unit,4364.21,2583612.32,Sea,Chennai,Karnataka,80567.62
+USA0068,2025-09-22,P020,IT Hardware,Technology,Export,United States,652,Unit,736.4,480132.8,Air,Mumbai,Maharashtra,56607.11
+USA0069,2025-10-18,P011,Tea,Agriculture,Import,United States,225,Kg,6.75,1518.75,Sea,JNPT,Maharashtra,40.01
+USA0070,2025-08-14,P008,Automobiles,Automotive,Import,United States,849,Unit,21193.68,17993434.32,Sea,JNPT,Karnataka,575843.88
+USA0071,2025-07-27,P018,Auto Components,Automotive,Export,United States,221,Unit,277.16,61252.36,Sea,Mundra,Gujarat,6579.1
+USA0072,2025-10-07,P002,Pharmaceuticals,Healthcare,Export,United States,842,Kg,34.94,29419.48,Sea,Chennai,Gujarat,1074.75
+USA0073,2025-04-09,P005,Gems and Jewellery,Gems,Export,United States,889,Kg,2002.8,1780489.2,Sea,Chennai,Gujarat,207844.58
+USA0074,2025-11-03,P015,Medical Devices,Healthcare,Import,United States,934,Unit,376.74,351875.16,Sea,Chennai,Maharashtra,37998.57
+USA0075,2025-11-21,P009,Organic Chemicals,Chemicals,Export,United States,22,Kg,17.86,392.92,Air,Mumbai,Tamil Nadu,41.55
+USA0076,2025-04-01,P018,Auto Components,Automotive,Export,United States,431,Unit,246.34,106172.54,Air,Chennai,Tamil Nadu,4605.19
+USA0077,2025-12-06,P005,Gems and Jewellery,Gems,Export,United States,758,Kg,1758.11,1332647.38,Sea,Mundra,Karnataka,54461.39
+USA0078,2025-03-30,P018,Auto Components,Automotive,Export,United States,477,Unit,210.01,100174.77,Sea,Chennai,Maharashtra,11547.12
+USA0079,2025-05-01,P001,Petroleum Products,Energy,Export,United States,879,Barrel,648.42,569961.18,Sea,Mundra,Tamil Nadu,26463.3
+USA0080,2025-02-27,P019,Fertilizers,Agriculture,Import,United States,776,Ton,545.63,423408.88,Air,Mumbai,Gujarat,36097.55
+USA0081,2025-08-06,P019,Fertilizers,Agriculture,Import,United States,126,Ton,489.03,61617.78,Sea,Mundra,Maharashtra,2149.72
+USA0082,2025-06-14,P011,Tea,Agriculture,Export,United States,301,Kg,6.3,1896.3,Sea,Mumbai,Gujarat,171.97
+USA0083,2025-02-11,P016,Plastic Products,Materials,Import,United States,783,Ton,1173.48,918834.84,Air,Chennai,Karnataka,101679.26
+USA0084,2025-06-23,P017,Leather Goods,Fashion,Import,United States,863,Unit,47.94,41372.22,Land,Mundra,Maharashtra,3581.57
+USA0085,2025-05-07,P014,Solar Equipment,Energy,Export,United States,818,Unit,2375.43,1943101.74,Sea,Mumbai,Gujarat,166251.79
+USA0086,2025-06-08,P015,Medical Devices,Healthcare,Export,United States,445,Unit,461.57,205398.65,Air,JNPT,Maharashtra,7822.56
+USA0087,2025-06-28,P005,Gems and Jewellery,Gems,Export,United States,443,Kg,1905.1,843959.3,Sea,JNPT,Tamil Nadu,80038.52
+USA0088,2025-03-28,P005,Gems and Jewellery,Gems,Export,United States,703,Kg,2011.99,1414428.97,Sea,Mundra,Maharashtra,69087.41
+USA0089,2025-03-31,P004,Textiles,Textiles,Export,United States,153,Kg,17.18,2628.54,Sea,Chennai,Karnataka,73.66
+USA0090,2025-08-10,P016,Plastic Products,Materials,Import,United States,126,Ton,1159.02,146036.52,Sea,JNPT,Maharashtra,6882.29
+USA0091,2025-11-22,P007,Electronic Components,Electronics,Export,United States,128,Unit,104.38,13360.64,Sea,Mumbai,Maharashtra,932.17
+USA0092,2025-04-27,P013,Cotton,Textiles,Export,United States,71,Ton,1856.37,131802.27,Air,Mundra,Gujarat,15397.56
+USA0093,2025-05-05,P017,Leather Goods,Fashion,Export,United States,73,Unit,45.88,3349.24,Sea,Chennai,Gujarat,91.9
+USA0094,2025-07-04,P010,Iron and Steel,Metals,Export,United States,520,Ton,816.44,424548.8,Air,Mumbai,Gujarat,28078.49
+USA0095,2025-02-15,P018,Auto Components,Automotive,Import,United States,19,Unit,177.0,3363.0,Sea,Mundra,Tamil Nadu,314.34
+USA0096,2025-05-02,P016,Plastic Products,Materials,Import,United States,720,Ton,1082.27,779234.4,Sea,Chennai,Gujarat,30856.86
+USA0097,2025-08-27,P012,Coffee,Agriculture,Export,United States,232,Kg,12.69,2944.08,Air,JNPT,Gujarat,289.73
+USA0098,2025-07-10,P001,Petroleum Products,Energy,Import,United States,634,Barrel,780.4,494773.6,Sea,Mundra,Tamil Nadu,13021.48
+USA0099,2025-07-07,P013,Cotton,Textiles,Import,United States,470,Ton,1597.76,750947.2,Sea,Mundra,Karnataka,84989.6
+USA0100,2025-01-05,P009,Organic Chemicals,Chemicals,Export,United States,806,Kg,21.24,17119.44,Sea,Mundra,Gujarat,1154.32
+USA0101,2025-11-11,P017,Leather Goods,Fashion,Export,United States,272,Unit,63.67,17318.24,Air,Mundra,Karnataka,437.41
+USA0102,2025-07-10,P009,Organic Chemicals,Chemicals,Import,United States,749,Kg,17.81,13339.69,Air,JNPT,Tamil Nadu,959.21
+USA0103,2025-05-03,P020,IT Hardware,Technology,Export,United States,177,Unit,783.25,138635.25,Air,Mundra,Tamil Nadu,15681.81
+USA0104,2025-08-05,P003,Rice,Agriculture,Import,United States,399,Ton,709.74,283186.26,Sea,JNPT,Gujarat,27521.81
+USA0105,2025-08-21,P007,Electronic Components,Electronics,Export,United States,521,Unit,96.77,50417.17,Land,Chennai,Karnataka,5757.28
+USA0106,2025-08-10,P007,Electronic Components,Electronics,Export,United States,852,Unit,92.39,78716.28,Sea,Mumbai,Tamil Nadu,5951.19
+USA0107,2025-06-04,P018,Auto Components,Automotive,Import,United States,642,Unit,240.03,154099.26,Land,Mundra,Karnataka,13002.83
+USA0108,2025-05-18,P020,IT Hardware,Technology,Export,United States,159,Unit,791.64,125870.76,Sea,Mundra,Gujarat,9789.01
+USA0109,2025-12-17,P007,Electronic Components,Electronics,Import,United States,195,Unit,87.11,16986.45,Sea,Chennai,Maharashtra,1206.94
+USA0110,2025-10-18,P012,Coffee,Agriculture,Import,United States,88,Kg,8.68,763.84,Sea,Mumbai,Tamil Nadu,32.01
+USA0111,2025-07-24,P010,Iron and Steel,Metals,Import,United States,519,Ton,888.79,461282.01,Sea,Mundra,Gujarat,43612.58
+USA0112,2025-06-17,P011,Tea,Agriculture,Import,United States,894,Kg,8.23,7357.62,Sea,Mumbai,Karnataka,816.42
+USA0113,2025-02-12,P012,Coffee,Agriculture,Import,United States,565,Kg,12.94,7311.1,Land,Mumbai,Tamil Nadu,294.04
+USA0114,2025-08-27,P009,Organic Chemicals,Chemicals,Export,United States,567,Kg,16.73,9485.91,Sea,Mumbai,Tamil Nadu,1133.57
+USA0115,2025-10-16,P005,Gems and Jewellery,Gems,Import,United States,331,Kg,1663.05,550469.55,Land,Mundra,Gujarat,27056.82
+USA0116,2025-01-19,P003,Rice,Agriculture,Export,United States,13,Ton,711.5,9249.5,Sea,Chennai,Gujarat,291.44
+USA0117,2025-09-09,P015,Medical Devices,Healthcare,Import,United States,450,Unit,445.3,200385.0,Air,Chennai,Maharashtra,17638.41
+USA0118,2025-03-10,P015,Medical Devices,Healthcare,Export,United States,139,Unit,387.68,53887.52,Sea,JNPT,Gujarat,3798.51
+USA0119,2025-04-20,P017,Leather Goods,Fashion,Import,United States,55,Unit,50.39,2771.45,Air,Mumbai,Gujarat,328.49
+USA0120,2025-04-17,P005,Gems and Jewellery,Gems,Export,United States,666,Kg,1710.47,1139173.02,Sea,Chennai,Tamil Nadu,43720.73

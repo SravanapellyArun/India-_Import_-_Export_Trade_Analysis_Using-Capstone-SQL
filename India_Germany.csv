@@ -1,0 +1,121 @@
+Trade_ID,Trade_Date,Product_ID,Product_Name,Product_Category,Trade_Type,Partner_Country,Quantity,Unit,Unit_Price_USD,Total_Value_USD,Transport_Mode,Indian_Port,Indian_State,Customs_Duty_USD
+GER0001,2025-05-03,P005,Gems and Jewellery,Gems,Export,Germany,293,Kg,1769.99,518607.07,Sea,Mundra,Tamil Nadu,34704.78
+GER0002,2025-05-08,P002,Pharmaceuticals,Healthcare,Import,Germany,744,Kg,37.0,27528.0,Sea,JNPT,Tamil Nadu,1411.95
+GER0003,2025-01-04,P010,Iron and Steel,Metals,Import,Germany,34,Ton,874.85,29744.9,Sea,Chennai,Gujarat,3263.75
+GER0004,2025-03-13,P009,Organic Chemicals,Chemicals,Export,Germany,536,Kg,21.58,11566.88,Land,Chennai,Tamil Nadu,366.58
+GER0005,2025-06-08,P004,Textiles,Textiles,Import,Germany,659,Kg,14.99,9878.41,Sea,JNPT,Maharashtra,957.46
+GER0006,2025-05-28,P001,Petroleum Products,Energy,Export,Germany,867,Barrel,670.12,580994.04,Sea,Mumbai,Gujarat,60740.91
+GER0007,2025-07-01,P014,Solar Equipment,Energy,Import,Germany,345,Unit,2515.87,867975.15,Air,Mundra,Maharashtra,34269.09
+GER0008,2025-07-01,P014,Solar Equipment,Energy,Import,Germany,780,Unit,2243.59,1750000.2,Sea,Chennai,Tamil Nadu,171576.89
+GER0009,2025-03-24,P004,Textiles,Textiles,Export,Germany,201,Kg,14.66,2946.66,Sea,Mumbai,Tamil Nadu,301.3
+GER0010,2025-05-04,P011,Tea,Agriculture,Import,Germany,142,Kg,7.35,1043.7,Sea,Mumbai,Maharashtra,109.81
+GER0011,2025-06-29,P018,Auto Components,Automotive,Export,Germany,209,Unit,200.33,41868.97,Air,Chennai,Tamil Nadu,1557.02
+GER0012,2025-09-07,P001,Petroleum Products,Energy,Export,Germany,647,Barrel,861.73,557539.31,Sea,JNPT,Gujarat,52374.07
+GER0013,2025-02-20,P013,Cotton,Textiles,Export,Germany,873,Ton,1705.2,1488639.6,Sea,Mundra,Gujarat,158267.22
+GER0014,2025-05-08,P011,Tea,Agriculture,Import,Germany,691,Kg,7.84,5417.44,Land,Mundra,Tamil Nadu,603.16
+GER0015,2025-05-09,P005,Gems and Jewellery,Gems,Import,Germany,503,Kg,1816.62,913759.86,Sea,Chennai,Gujarat,49171.16
+GER0016,2025-06-06,P007,Electronic Components,Electronics,Import,Germany,818,Unit,90.92,74372.56,Air,Mundra,Maharashtra,2804.3
+GER0017,2025-07-12,P019,Fertilizers,Agriculture,Export,Germany,620,Ton,504.02,312492.4,Land,Mumbai,Maharashtra,36488.03
+GER0018,2025-01-26,P018,Auto Components,Automotive,Export,Germany,495,Unit,174.13,86194.35,Sea,Chennai,Gujarat,2477.44
+GER0019,2025-09-30,P004,Textiles,Textiles,Export,Germany,431,Kg,12.5,5387.5,Sea,Chennai,Maharashtra,639.99
+GER0020,2025-06-18,P008,Automobiles,Automotive,Export,Germany,365,Unit,18915.63,6904204.95,Land,Mumbai,Maharashtra,347996.62
+GER0021,2025-07-20,P014,Solar Equipment,Energy,Import,Germany,566,Unit,2679.95,1516851.7,Air,JNPT,Tamil Nadu,97707.49
+GER0022,2025-03-23,P003,Rice,Agriculture,Import,Germany,512,Ton,594.78,304527.36,Sea,Mumbai,Tamil Nadu,35838.11
+GER0023,2025-09-13,P002,Pharmaceuticals,Healthcare,Export,Germany,775,Kg,35.99,27892.25,Air,Mundra,Maharashtra,2155.41
+GER0024,2025-12-26,P005,Gems and Jewellery,Gems,Export,Germany,334,Kg,2322.04,775561.36,Air,Mundra,Tamil Nadu,69107.84
+GER0025,2025-05-28,P008,Automobiles,Automotive,Export,Germany,627,Unit,15927.09,9986285.43,Sea,JNPT,Gujarat,1062373.06
+GER0026,2025-05-03,P017,Leather Goods,Fashion,Import,Germany,735,Unit,43.14,31707.9,Sea,Chennai,Maharashtra,2509.41
+GER0027,2025-11-29,P007,Electronic Components,Electronics,Import,Germany,567,Unit,110.43,62613.81,Sea,Mundra,Maharashtra,6951.33
+GER0028,2025-06-15,P002,Pharmaceuticals,Healthcare,Export,Germany,434,Kg,27.9,12108.6,Air,JNPT,Maharashtra,764.44
+GER0029,2025-06-10,P002,Pharmaceuticals,Healthcare,Import,Germany,948,Kg,25.11,23804.28,Sea,Mumbai,Maharashtra,1172.15
+GER0030,2025-03-14,P017,Leather Goods,Fashion,Export,Germany,52,Unit,42.35,2202.2,Land,Chennai,Maharashtra,197.13
+GER0031,2025-04-14,P014,Solar Equipment,Energy,Import,Germany,716,Unit,1990.84,1425441.44,Sea,JNPT,Maharashtra,169825.78
+GER0032,2025-07-15,P012,Coffee,Agriculture,Import,Germany,726,Kg,8.15,5916.9,Sea,Chennai,Gujarat,264.92
+GER0033,2025-07-19,P018,Auto Components,Automotive,Import,Germany,655,Unit,220.02,144113.1,Sea,Mundra,Maharashtra,12635.79
+GER0034,2025-08-09,P008,Automobiles,Automotive,Export,Germany,837,Unit,18430.61,15426420.57,Sea,Chennai,Tamil Nadu,857042.13
+GER0035,2025-08-03,P018,Auto Components,Automotive,Import,Germany,247,Unit,251.93,62226.71,Air,Mundra,Gujarat,3181.12
+GER0036,2025-11-05,P002,Pharmaceuticals,Healthcare,Export,Germany,179,Kg,34.71,6213.09,Sea,Chennai,Gujarat,191.47
+GER0037,2025-12-05,P004,Textiles,Textiles,Import,Germany,914,Kg,10.97,10026.58,Air,Mundra,Gujarat,1145.53
+GER0038,2025-06-17,P010,Iron and Steel,Metals,Export,Germany,172,Ton,754.24,129729.28,Sea,Chennai,Maharashtra,13498.08
+GER0039,2025-06-12,P006,Machinery,Engineering,Import,Germany,517,Unit,4193.21,2167889.57,Sea,Mumbai,Tamil Nadu,98807.07
+GER0040,2025-01-13,P015,Medical Devices,Healthcare,Export,Germany,588,Unit,351.59,206734.92,Sea,Mumbai,Gujarat,16188.11
+GER0041,2025-03-31,P015,Medical Devices,Healthcare,Export,Germany,288,Unit,358.35,103204.8,Sea,Mumbai,Maharashtra,8912.62
+GER0042,2025-08-14,P014,Solar Equipment,Energy,Export,Germany,778,Unit,2507.17,1950578.26,Sea,Mumbai,Tamil Nadu,208398.14
+GER0043,2025-07-13,P011,Tea,Agriculture,Import,Germany,904,Kg,7.93,7168.72,Sea,Chennai,Tamil Nadu,789.04
+GER0044,2025-02-10,P008,Automobiles,Automotive,Export,Germany,218,Unit,13464.11,2935175.98,Sea,Chennai,Gujarat,304206.03
+GER0045,2025-08-15,P010,Iron and Steel,Metals,Export,Germany,143,Ton,710.5,101601.5,Sea,Chennai,Gujarat,3695.46
+GER0046,2025-06-22,P007,Electronic Components,Electronics,Import,Germany,212,Unit,106.96,22675.52,Sea,JNPT,Maharashtra,1660.08
+GER0047,2025-04-25,P014,Solar Equipment,Energy,Export,Germany,800,Unit,2683.68,2146944.0,Air,Mumbai,Maharashtra,241471.71
+GER0048,2025-01-28,P016,Plastic Products,Materials,Import,Germany,234,Ton,927.56,217049.04,Sea,Mundra,Maharashtra,9951.33
+GER0049,2025-01-09,P014,Solar Equipment,Energy,Import,Germany,480,Unit,2789.3,1338864.0,Sea,Mundra,Tamil Nadu,124272.15
+GER0050,2025-01-18,P017,Leather Goods,Fashion,Export,Germany,699,Unit,57.09,39905.91,Air,Mundra,Tamil Nadu,2616.41
+GER0051,2025-03-28,P012,Coffee,Agriculture,Import,Germany,316,Kg,12.48,3943.68,Land,Mundra,Tamil Nadu,215.08
+GER0052,2025-04-23,P010,Iron and Steel,Metals,Export,Germany,692,Ton,1031.8,714005.6,Air,Chennai,Maharashtra,80105.13
+GER0053,2025-05-17,P014,Solar Equipment,Energy,Import,Germany,150,Unit,2717.52,407628.0,Air,Mundra,Tamil Nadu,33527.54
+GER0054,2025-08-17,P009,Organic Chemicals,Chemicals,Import,Germany,276,Kg,20.29,5600.04,Sea,Mumbai,Gujarat,236.09
+GER0055,2025-04-27,P006,Machinery,Engineering,Import,Germany,90,Unit,4885.98,439738.2,Sea,JNPT,Tamil Nadu,19782.92
+GER0056,2025-02-10,P012,Coffee,Agriculture,Import,Germany,770,Kg,12.29,9463.3,Sea,Chennai,Maharashtra,424.17
+GER0057,2025-05-07,P002,Pharmaceuticals,Healthcare,Export,Germany,554,Kg,28.34,15700.36,Sea,Mundra,Maharashtra,1262.68
+GER0058,2025-05-03,P015,Medical Devices,Healthcare,Export,Germany,893,Unit,324.56,289832.08,Sea,Mumbai,Tamil Nadu,16757.33
+GER0059,2025-11-15,P018,Auto Components,Automotive,Export,Germany,708,Unit,251.39,177984.12,Sea,Mumbai,Maharashtra,10865.99
+GER0060,2025-12-04,P013,Cotton,Textiles,Export,Germany,853,Ton,2291.07,1954282.71,Air,Mumbai,Tamil Nadu,146095.6
+GER0061,2025-10-31,P013,Cotton,Textiles,Import,Germany,779,Ton,2122.22,1653209.38,Sea,JNPT,Gujarat,138440.63
+GER0062,2025-05-27,P017,Leather Goods,Fashion,Import,Germany,666,Unit,43.46,28944.36,Sea,Mundra,Maharashtra,2551.63
+GER0063,2025-06-13,P012,Coffee,Agriculture,Import,Germany,511,Kg,9.2,4701.2,Land,Mundra,Maharashtra,310.4
+GER0064,2025-01-30,P007,Electronic Components,Electronics,Export,Germany,482,Unit,108.65,52369.3,Air,Mundra,Maharashtra,4707.87
+GER0065,2025-12-24,P013,Cotton,Textiles,Export,Germany,533,Ton,1587.14,845945.62,Land,Mundra,Maharashtra,42042.35
+GER0066,2025-06-22,P013,Cotton,Textiles,Import,Germany,767,Ton,1572.21,1205885.07,Air,Chennai,Tamil Nadu,34917.57
+GER0067,2025-12-17,P016,Plastic Products,Materials,Import,Germany,174,Ton,926.17,161153.58,Sea,Mumbai,Tamil Nadu,8918.47
+GER0068,2025-11-29,P019,Fertilizers,Agriculture,Import,Germany,929,Ton,392.69,364809.01,Sea,Mumbai,Gujarat,15428.19
+GER0069,2025-10-26,P004,Textiles,Textiles,Export,Germany,364,Kg,15.09,5492.76,Land,Mumbai,Maharashtra,281.03
+GER0070,2025-02-21,P005,Gems and Jewellery,Gems,Export,Germany,31,Kg,1700.09,52702.79,Air,Mundra,Gujarat,5524.52
+GER0071,2025-07-01,P015,Medical Devices,Healthcare,Export,Germany,70,Unit,390.56,27339.2,Sea,JNPT,Gujarat,1141.45
+GER0072,2025-09-01,P005,Gems and Jewellery,Gems,Export,Germany,656,Kg,1900.81,1246931.36,Sea,Mundra,Gujarat,74312.91
+GER0073,2025-12-09,P016,Plastic Products,Materials,Import,Germany,601,Ton,1331.07,799973.07,Air,Mundra,Tamil Nadu,89133.95
+GER0074,2025-01-10,P011,Tea,Agriculture,Import,Germany,701,Kg,7.32,5131.32,Sea,Mundra,Tamil Nadu,602.34
+GER0075,2025-02-09,P017,Leather Goods,Fashion,Import,Germany,892,Unit,59.33,52922.36,Sea,Chennai,Maharashtra,5503.02
+GER0076,2025-03-20,P011,Tea,Agriculture,Export,Germany,209,Kg,7.07,1477.63,Air,JNPT,Gujarat,114.76
+GER0077,2025-08-04,P017,Leather Goods,Fashion,Export,Germany,429,Unit,40.06,17185.74,Sea,Chennai,Maharashtra,1132.46
+GER0078,2025-09-25,P016,Plastic Products,Materials,Export,Germany,545,Ton,990.97,540078.65,Sea,Mundra,Maharashtra,50369.9
+GER0079,2025-11-21,P018,Auto Components,Automotive,Export,Germany,612,Unit,258.93,158465.16,Land,Chennai,Tamil Nadu,16567.23
+GER0080,2025-07-17,P006,Machinery,Engineering,Import,Germany,423,Unit,5230.94,2212687.62,Land,Mumbai,Tamil Nadu,124006.12
+GER0081,2025-08-25,P015,Medical Devices,Healthcare,Export,Germany,661,Unit,376.19,248661.59,Sea,Mumbai,Maharashtra,26425.48
+GER0082,2025-12-05,P006,Machinery,Engineering,Export,Germany,615,Unit,4356.42,2679198.3,Sea,JNPT,Gujarat,306855.62
+GER0083,2025-06-02,P005,Gems and Jewellery,Gems,Import,Germany,158,Kg,2010.07,317591.06,Sea,Mundra,Tamil Nadu,14184.88
+GER0084,2025-03-29,P009,Organic Chemicals,Chemicals,Import,Germany,90,Kg,16.47,1482.3,Sea,Mundra,Maharashtra,46.75
+GER0085,2025-08-14,P017,Leather Goods,Fashion,Import,Germany,324,Unit,45.34,14690.16,Air,Mumbai,Maharashtra,1574.72
+GER0086,2025-10-24,P002,Pharmaceuticals,Healthcare,Export,Germany,113,Kg,31.35,3542.55,Sea,Chennai,Tamil Nadu,143.65
+GER0087,2025-01-17,P004,Textiles,Textiles,Export,Germany,529,Kg,16.48,8717.92,Sea,Chennai,Tamil Nadu,682.21
+GER0088,2025-04-08,P016,Plastic Products,Materials,Import,Germany,372,Ton,1326.85,493588.2,Air,Mundra,Maharashtra,24119.38
+GER0089,2025-02-19,P009,Organic Chemicals,Chemicals,Export,Germany,885,Kg,22.09,19549.65,Sea,Mundra,Tamil Nadu,2093.8
+GER0090,2025-09-27,P005,Gems and Jewellery,Gems,Export,Germany,64,Kg,2478.46,158621.44,Sea,Mundra,Maharashtra,12370.64
+GER0091,2025-08-01,P019,Fertilizers,Agriculture,Import,Germany,629,Ton,539.27,339200.83,Air,Chennai,Maharashtra,18142.72
+GER0092,2025-12-25,P018,Auto Components,Automotive,Export,Germany,424,Unit,251.75,106742.0,Sea,Mumbai,Maharashtra,3980.92
+GER0093,2025-12-18,P011,Tea,Agriculture,Import,Germany,619,Kg,5.5,3404.5,Air,Mundra,Maharashtra,169.33
+GER0094,2025-12-21,P020,IT Hardware,Technology,Import,Germany,685,Unit,789.01,540471.85,Sea,Mumbai,Maharashtra,50870.05
+GER0095,2025-09-22,P015,Medical Devices,Healthcare,Export,Germany,588,Unit,336.26,197720.88,Sea,Mumbai,Gujarat,10537.63
+GER0096,2025-06-19,P014,Solar Equipment,Energy,Import,Germany,655,Unit,2215.78,1451335.9,Sea,Chennai,Tamil Nadu,138202.15
+GER0097,2025-06-02,P010,Iron and Steel,Metals,Import,Germany,423,Ton,945.82,400081.86,Sea,Chennai,Tamil Nadu,33758.86
+GER0098,2025-03-23,P013,Cotton,Textiles,Import,Germany,49,Ton,1731.15,84826.35,Sea,JNPT,Gujarat,3393.42
+GER0099,2025-12-05,P015,Medical Devices,Healthcare,Export,Germany,570,Unit,410.57,234024.9,Sea,JNPT,Maharashtra,18383.63
+GER0100,2025-08-24,P016,Plastic Products,Materials,Import,Germany,832,Ton,1006.77,837632.64,Sea,Chennai,Gujarat,77927.79
+GER0101,2025-07-03,P003,Rice,Agriculture,Import,Germany,304,Ton,469.67,142779.68,Sea,Chennai,Gujarat,4121.89
+GER0102,2025-03-08,P009,Organic Chemicals,Chemicals,Export,Germany,191,Kg,20.79,3970.89,Air,JNPT,Gujarat,450.48
+GER0103,2025-05-24,P009,Organic Chemicals,Chemicals,Export,Germany,118,Kg,23.42,2763.56,Sea,JNPT,Tamil Nadu,240.95
+GER0104,2025-07-27,P009,Organic Chemicals,Chemicals,Export,Germany,670,Kg,20.17,13513.9,Air,Mumbai,Maharashtra,1202.16
+GER0105,2025-06-26,P001,Petroleum Products,Energy,Export,Germany,269,Barrel,863.18,232195.42,Air,Chennai,Gujarat,26109.57
+GER0106,2025-06-21,P010,Iron and Steel,Metals,Export,Germany,771,Ton,994.68,766898.28,Land,Chennai,Maharashtra,46145.54
+GER0107,2025-12-13,P011,Tea,Agriculture,Import,Germany,786,Kg,5.63,4425.18,Air,Mumbai,Maharashtra,301.58
+GER0108,2025-10-06,P017,Leather Goods,Fashion,Import,Germany,814,Unit,49.46,40260.44,Land,Chennai,Tamil Nadu,4097.79
+GER0109,2025-03-03,P014,Solar Equipment,Energy,Import,Germany,498,Unit,2545.29,1267554.42,Sea,Mundra,Maharashtra,105071.35
+GER0110,2025-10-30,P009,Organic Chemicals,Chemicals,Import,Germany,669,Kg,20.25,13547.25,Sea,Chennai,Tamil Nadu,1039.51
+GER0111,2025-08-06,P005,Gems and Jewellery,Gems,Import,Germany,819,Kg,1704.96,1396362.24,Sea,Mundra,Tamil Nadu,75823.25
+GER0112,2025-03-10,P013,Cotton,Textiles,Export,Germany,831,Ton,2018.31,1677215.61,Land,Mundra,Tamil Nadu,43290.69
+GER0113,2025-07-01,P005,Gems and Jewellery,Gems,Import,Germany,845,Kg,1948.5,1646482.5,Air,Chennai,Gujarat,95755.26
+GER0114,2025-02-20,P008,Automobiles,Automotive,Export,Germany,501,Unit,15092.01,7561097.01,Sea,Chennai,Gujarat,478025.0
+GER0115,2025-09-10,P003,Rice,Agriculture,Export,Germany,70,Ton,462.01,32340.7,Sea,Chennai,Maharashtra,1088.1
+GER0116,2025-09-12,P011,Tea,Agriculture,Export,Germany,405,Kg,8.16,3304.8,Sea,Chennai,Maharashtra,388.23
+GER0117,2025-10-25,P016,Plastic Products,Materials,Import,Germany,929,Ton,942.72,875786.88,Sea,Mumbai,Gujarat,102537.71
+GER0118,2025-12-06,P006,Machinery,Engineering,Export,Germany,318,Unit,4921.26,1564960.68,Sea,Mundra,Gujarat,80551.08
+GER0119,2025-03-28,P014,Solar Equipment,Energy,Export,Germany,890,Unit,2760.6,2456934.0,Sea,Chennai,Gujarat,131503.59
+GER0120,2025-11-25,P012,Coffee,Agriculture,Export,Germany,366,Kg,11.14,4077.24,Sea,Chennai,Maharashtra,237.85

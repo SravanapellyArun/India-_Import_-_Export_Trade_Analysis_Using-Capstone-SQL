@@ -1,0 +1,121 @@
+Trade_ID,Trade_Date,Product_ID,Product_Name,Product_Category,Trade_Type,Partner_Country,Quantity,Unit,Unit_Price_USD,Total_Value_USD,Transport_Mode,Indian_Port,Indian_State,Customs_Duty_USD
+CHI0001,2025-11-30,P009,Organic Chemicals,Chemicals,Export,China,338,Kg,19.57,6614.66,Land,Kolkata,West Bengal,226.26
+CHI0002,2025-02-02,P005,Gems and Jewellery,Gems,Export,China,667,Kg,1741.84,1161807.28,Sea,Mundra,Gujarat,107489.49
+CHI0003,2025-06-25,P014,Solar Equipment,Energy,Export,China,80,Unit,2239.62,179169.6,Sea,Chennai,Maharashtra,7705.19
+CHI0004,2025-11-26,P001,Petroleum Products,Energy,Import,China,755,Barrel,546.83,412856.65,Sea,Mundra,West Bengal,48283.23
+CHI0005,2025-01-02,P018,Auto Components,Automotive,Export,China,218,Unit,172.6,37626.8,Sea,Mundra,Gujarat,1257.1
+CHI0006,2025-12-07,P020,IT Hardware,Technology,Import,China,54,Unit,673.91,36391.14,Sea,Chennai,Tamil Nadu,2054.86
+CHI0007,2025-01-17,P012,Coffee,Agriculture,Export,China,393,Kg,8.74,3434.82,Air,JNPT,West Bengal,364.29
+CHI0008,2025-04-29,P004,Textiles,Textiles,Import,China,611,Kg,8.94,5462.34,Land,Mundra,Maharashtra,520.15
+CHI0009,2025-07-28,P011,Tea,Agriculture,Import,China,701,Kg,6.35,4451.35,Sea,JNPT,Gujarat,159.7
+CHI0010,2025-09-15,P008,Automobiles,Automotive,Export,China,582,Unit,14164.69,8243849.58,Land,Kolkata,West Bengal,349192.21
+CHI0011,2025-08-07,P009,Organic Chemicals,Chemicals,Export,China,495,Kg,15.81,7825.95,Sea,Chennai,Maharashtra,223.31
+CHI0012,2025-03-16,P012,Coffee,Agriculture,Import,China,557,Kg,7.57,4216.49,Sea,JNPT,Tamil Nadu,155.63
+CHI0013,2025-11-08,P020,IT Hardware,Technology,Import,China,802,Unit,628.36,503944.72,Sea,JNPT,Tamil Nadu,16981.49
+CHI0014,2025-08-29,P014,Solar Equipment,Energy,Import,China,496,Unit,2291.55,1136608.8,Sea,Mundra,Tamil Nadu,97877.39
+CHI0015,2025-11-07,P020,IT Hardware,Technology,Import,China,310,Unit,671.28,208096.8,Sea,Mundra,Maharashtra,23789.47
+CHI0016,2025-12-17,P002,Pharmaceuticals,Healthcare,Import,China,675,Kg,20.54,13864.5,Sea,Kolkata,Maharashtra,429.84
+CHI0017,2025-04-13,P005,Gems and Jewellery,Gems,Import,China,623,Kg,1510.44,941004.12,Sea,JNPT,Gujarat,41822.5
+CHI0018,2025-12-03,P015,Medical Devices,Healthcare,Export,China,297,Unit,252.19,74900.43,Land,JNPT,Maharashtra,8874.1
+CHI0019,2025-09-08,P016,Plastic Products,Materials,Export,China,494,Ton,756.83,373874.02,Sea,JNPT,West Bengal,44851.82
+CHI0020,2025-11-30,P004,Textiles,Textiles,Import,China,929,Kg,10.82,10051.78,Sea,Mundra,West Bengal,632.4
+CHI0021,2025-12-01,P016,Plastic Products,Materials,Import,China,503,Ton,1085.24,545875.72,Air,Chennai,Maharashtra,64252.44
+CHI0022,2025-01-19,P004,Textiles,Textiles,Export,China,816,Kg,12.66,10330.56,Sea,Chennai,Maharashtra,715.45
+CHI0023,2025-07-15,P002,Pharmaceuticals,Healthcare,Import,China,389,Kg,27.78,10806.42,Sea,JNPT,Gujarat,1186.2
+CHI0024,2025-09-12,P005,Gems and Jewellery,Gems,Export,China,580,Kg,1840.99,1067774.2,Land,JNPT,Tamil Nadu,92537.66
+CHI0025,2025-09-17,P018,Auto Components,Automotive,Export,China,918,Unit,167.3,153581.4,Land,Kolkata,Gujarat,7928.85
+CHI0026,2025-08-18,P012,Coffee,Agriculture,Export,China,925,Kg,6.94,6419.5,Sea,Mundra,West Bengal,686.64
+CHI0027,2025-11-02,P002,Pharmaceuticals,Healthcare,Export,China,416,Kg,26.65,11086.4,Sea,Chennai,West Bengal,386.52
+CHI0028,2025-11-21,P015,Medical Devices,Healthcare,Import,China,265,Unit,245.65,65097.25,Air,Mundra,Gujarat,4365.91
+CHI0029,2025-09-05,P003,Rice,Agriculture,Export,China,115,Ton,541.01,62216.15,Sea,Chennai,Maharashtra,5989.7
+CHI0030,2025-02-28,P011,Tea,Agriculture,Import,China,372,Kg,6.76,2514.72,Sea,Kolkata,West Bengal,182.16
+CHI0031,2025-06-20,P007,Electronic Components,Electronics,Export,China,127,Unit,91.81,11659.87,Sea,Kolkata,Maharashtra,1051.13
+CHI0032,2025-10-20,P012,Coffee,Agriculture,Export,China,465,Kg,7.28,3385.2,Air,Chennai,Gujarat,344.12
+CHI0033,2025-02-22,P013,Cotton,Textiles,Import,China,183,Ton,1225.01,224176.83,Sea,Kolkata,Tamil Nadu,13215.68
+CHI0034,2025-07-06,P007,Electronic Components,Electronics,Import,China,91,Unit,86.58,7878.78,Air,Chennai,Tamil Nadu,327.21
+CHI0035,2025-10-29,P020,IT Hardware,Technology,Import,China,228,Unit,438.24,99918.72,Land,Chennai,West Bengal,4890.55
+CHI0036,2025-01-24,P018,Auto Components,Automotive,Export,China,322,Unit,158.9,51165.8,Air,JNPT,Gujarat,3047.71
+CHI0037,2025-07-14,P003,Rice,Agriculture,Import,China,717,Ton,388.99,278905.83,Air,Kolkata,Tamil Nadu,10249.46
+CHI0038,2025-03-24,P004,Textiles,Textiles,Import,China,734,Kg,12.43,9123.62,Sea,Kolkata,West Bengal,955.19
+CHI0039,2025-09-05,P020,IT Hardware,Technology,Export,China,50,Unit,596.29,29814.5,Air,Chennai,West Bengal,1695.72
+CHI0040,2025-12-21,P008,Automobiles,Automotive,Import,China,32,Unit,13910.49,445135.68,Sea,Kolkata,West Bengal,27158.49
+CHI0041,2025-10-22,P019,Fertilizers,Agriculture,Import,China,354,Ton,403.53,142849.62,Sea,Kolkata,Gujarat,7605.99
+CHI0042,2025-01-20,P013,Cotton,Textiles,Import,China,785,Ton,1402.4,1100884.0,Sea,Kolkata,Maharashtra,42043.5
+CHI0043,2025-06-11,P002,Pharmaceuticals,Healthcare,Export,China,450,Kg,23.36,10512.0,Air,Chennai,Tamil Nadu,669.65
+CHI0044,2025-06-26,P007,Electronic Components,Electronics,Export,China,302,Unit,80.79,24398.58,Sea,Mundra,Gujarat,1750.1
+CHI0045,2025-05-16,P010,Iron and Steel,Metals,Export,China,215,Ton,751.89,161656.35,Air,Kolkata,Tamil Nadu,8558.12
+CHI0046,2025-10-20,P009,Organic Chemicals,Chemicals,Import,China,97,Kg,18.0,1746.0,Sea,Kolkata,Gujarat,78.77
+CHI0047,2025-04-20,P006,Machinery,Engineering,Import,China,688,Unit,4584.25,3153964.0,Land,Chennai,Tamil Nadu,233823.84
+CHI0048,2025-01-13,P012,Coffee,Agriculture,Import,China,23,Kg,9.63,221.49,Sea,Chennai,West Bengal,25.37
+CHI0049,2025-02-07,P010,Iron and Steel,Metals,Export,China,492,Ton,702.11,345438.12,Air,JNPT,Tamil Nadu,41447.56
+CHI0050,2025-07-20,P008,Automobiles,Automotive,Import,China,266,Unit,11535.9,3068549.4,Sea,JNPT,Tamil Nadu,204674.67
+CHI0051,2025-08-01,P002,Pharmaceuticals,Healthcare,Export,China,907,Kg,23.57,21377.99,Sea,JNPT,Maharashtra,1329.8
+CHI0052,2025-06-17,P011,Tea,Agriculture,Import,China,13,Kg,6.5,84.5,Sea,Kolkata,Tamil Nadu,6.34
+CHI0053,2025-07-25,P019,Fertilizers,Agriculture,Export,China,501,Ton,287.48,144027.48,Land,JNPT,West Bengal,10804.09
+CHI0054,2025-12-31,P018,Auto Components,Automotive,Import,China,573,Unit,146.07,83698.11,Sea,Mundra,Gujarat,3663.54
+CHI0055,2025-09-04,P010,Iron and Steel,Metals,Import,China,836,Ton,554.7,463729.2,Sea,Kolkata,Tamil Nadu,26082.87
+CHI0056,2025-09-03,P019,Fertilizers,Agriculture,Import,China,589,Ton,304.78,179515.42,Air,JNPT,Gujarat,5718.83
+CHI0057,2025-02-04,P018,Auto Components,Automotive,Export,China,375,Unit,142.65,53493.75,Land,Chennai,Gujarat,3569.77
+CHI0058,2025-02-07,P018,Auto Components,Automotive,Export,China,185,Unit,198.69,36757.65,Sea,JNPT,Maharashtra,1613.07
+CHI0059,2025-01-08,P019,Fertilizers,Agriculture,Import,China,724,Ton,306.57,221956.68,Sea,Mundra,Maharashtra,26162.34
+CHI0060,2025-10-20,P001,Petroleum Products,Energy,Import,China,826,Barrel,515.26,425604.76,Land,Chennai,West Bengal,35507.72
+CHI0061,2025-05-03,P002,Pharmaceuticals,Healthcare,Import,China,470,Kg,24.6,11562.0,Sea,Chennai,Maharashtra,297.67
+CHI0062,2025-11-15,P017,Leather Goods,Fashion,Export,China,569,Unit,49.14,27960.66,Sea,Chennai,West Bengal,3109.19
+CHI0063,2025-09-27,P004,Textiles,Textiles,Import,China,170,Kg,9.38,1594.6,Sea,Kolkata,Maharashtra,94.24
+CHI0064,2025-07-29,P007,Electronic Components,Electronics,Export,China,274,Unit,76.92,21076.08,Sea,JNPT,Gujarat,2044.9
+CHI0065,2025-06-11,P002,Pharmaceuticals,Healthcare,Export,China,100,Kg,24.98,2498.0,Air,JNPT,West Bengal,106.41
+CHI0066,2025-02-19,P005,Gems and Jewellery,Gems,Import,China,770,Kg,1406.95,1083351.5,Sea,Chennai,Gujarat,125545.93
+CHI0067,2025-04-02,P004,Textiles,Textiles,Export,China,640,Kg,12.56,8038.4,Sea,Kolkata,Gujarat,583.11
+CHI0068,2025-03-20,P005,Gems and Jewellery,Gems,Export,China,27,Kg,1839.85,49675.95,Land,Chennai,Tamil Nadu,5232.63
+CHI0069,2025-04-09,P009,Organic Chemicals,Chemicals,Export,China,702,Kg,14.57,10228.14,Sea,JNPT,West Bengal,954.96
+CHI0070,2025-03-26,P006,Machinery,Engineering,Export,China,809,Unit,4694.39,3797761.51,Air,Kolkata,Tamil Nadu,442161.35
+CHI0071,2025-07-22,P020,IT Hardware,Technology,Export,China,251,Unit,438.62,110093.62,Sea,JNPT,Gujarat,8345.37
+CHI0072,2025-09-03,P007,Electronic Components,Electronics,Import,China,787,Unit,77.77,61204.99,Air,JNPT,Maharashtra,6608.78
+CHI0073,2025-08-13,P002,Pharmaceuticals,Healthcare,Export,China,338,Kg,31.52,10653.76,Sea,JNPT,Tamil Nadu,1278.45
+CHI0074,2025-10-31,P006,Machinery,Engineering,Export,China,256,Unit,4531.03,1159943.68,Sea,Kolkata,Tamil Nadu,38478.26
+CHI0075,2025-08-04,P014,Solar Equipment,Energy,Import,China,620,Unit,2236.01,1386326.2,Sea,Kolkata,Tamil Nadu,104456.98
+CHI0076,2025-08-09,P011,Tea,Agriculture,Export,China,638,Kg,5.61,3579.18,Air,Mundra,Gujarat,212.61
+CHI0077,2025-04-06,P013,Cotton,Textiles,Import,China,295,Ton,1847.22,544929.9,Air,Mundra,Gujarat,64602.37
+CHI0078,2025-01-24,P003,Rice,Agriculture,Import,China,766,Ton,541.01,414413.66,Land,JNPT,Tamil Nadu,36547.55
+CHI0079,2025-08-14,P014,Solar Equipment,Energy,Export,China,292,Unit,1856.8,542185.6,Land,Kolkata,Maharashtra,55486.77
+CHI0080,2025-09-25,P005,Gems and Jewellery,Gems,Export,China,154,Kg,1336.44,205811.76,Sea,Chennai,Tamil Nadu,7110.42
+CHI0081,2025-10-02,P011,Tea,Agriculture,Export,China,157,Kg,5.97,937.29,Air,Kolkata,Tamil Nadu,27.52
+CHI0082,2025-07-27,P010,Iron and Steel,Metals,Export,China,858,Ton,648.15,556112.7,Sea,Chennai,Gujarat,66172.27
+CHI0083,2025-12-28,P010,Iron and Steel,Metals,Import,China,593,Ton,555.97,329690.21,Sea,JNPT,Maharashtra,22648.66
+CHI0084,2025-08-15,P008,Automobiles,Automotive,Export,China,181,Unit,11440.12,2070661.72,Sea,Kolkata,Tamil Nadu,54406.74
+CHI0085,2025-07-13,P015,Medical Devices,Healthcare,Export,China,314,Unit,251.5,78971.0,Air,JNPT,Gujarat,8740.69
+CHI0086,2025-04-13,P001,Petroleum Products,Energy,Export,China,462,Barrel,649.09,299879.58,Sea,Mundra,West Bengal,12514.52
+CHI0087,2025-03-20,P015,Medical Devices,Healthcare,Import,China,329,Unit,273.77,90070.33,Air,JNPT,Gujarat,9990.53
+CHI0088,2025-10-31,P016,Plastic Products,Materials,Import,China,690,Ton,1040.95,718255.5,Sea,JNPT,West Bengal,85210.28
+CHI0089,2025-05-30,P009,Organic Chemicals,Chemicals,Import,China,582,Kg,14.71,8561.22,Land,JNPT,West Bengal,309.17
+CHI0090,2025-03-10,P016,Plastic Products,Materials,Import,China,171,Ton,917.38,156871.98,Sea,Mundra,West Bengal,5979.68
+CHI0091,2025-07-25,P007,Electronic Components,Electronics,Import,China,675,Unit,90.49,61080.75,Sea,Chennai,Tamil Nadu,5659.03
+CHI0092,2025-09-22,P002,Pharmaceuticals,Healthcare,Export,China,718,Kg,29.21,20972.78,Land,Chennai,West Bengal,675.64
+CHI0093,2025-12-25,P018,Auto Components,Automotive,Import,China,724,Unit,202.95,146935.8,Sea,Chennai,Maharashtra,14994.84
+CHI0094,2025-03-07,P002,Pharmaceuticals,Healthcare,Export,China,169,Kg,21.39,3614.91,Sea,JNPT,Tamil Nadu,244.18
+CHI0095,2025-08-19,P019,Fertilizers,Agriculture,Import,China,798,Ton,356.23,284271.54,Sea,JNPT,West Bengal,21506.53
+CHI0096,2025-08-15,P012,Coffee,Agriculture,Import,China,368,Kg,9.41,3462.88,Sea,JNPT,Gujarat,181.79
+CHI0097,2025-04-23,P014,Solar Equipment,Energy,Import,China,932,Unit,1944.76,1812516.32,Air,Mundra,Gujarat,161796.95
+CHI0098,2025-05-10,P007,Electronic Components,Electronics,Import,China,777,Unit,87.19,67746.63,Sea,Mundra,West Bengal,3893.52
+CHI0099,2025-10-21,P007,Electronic Components,Electronics,Import,China,684,Unit,92.11,63003.24,Sea,Mundra,Tamil Nadu,7277.05
+CHI0100,2025-09-03,P004,Textiles,Textiles,Export,China,672,Kg,10.02,6733.44,Air,Kolkata,Maharashtra,296.01
+CHI0101,2025-02-07,P011,Tea,Agriculture,Export,China,328,Kg,6.09,1997.52,Air,Chennai,Gujarat,113.32
+CHI0102,2025-11-22,P002,Pharmaceuticals,Healthcare,Import,China,598,Kg,20.63,12336.74,Sea,Mundra,West Bengal,572.4
+CHI0103,2025-04-30,P017,Leather Goods,Fashion,Export,China,188,Unit,47.56,8941.28,Land,Mundra,West Bengal,769.5
+CHI0104,2025-09-14,P004,Textiles,Textiles,Export,China,514,Kg,9.94,5109.16,Air,Mundra,Maharashtra,402.32
+CHI0105,2025-11-21,P019,Fertilizers,Agriculture,Import,China,579,Ton,299.75,173555.25,Air,Mundra,Tamil Nadu,16535.63
+CHI0106,2025-06-20,P010,Iron and Steel,Metals,Export,China,213,Ton,864.35,184106.55,Land,Chennai,Tamil Nadu,7561.05
+CHI0107,2025-10-13,P008,Automobiles,Automotive,Export,China,341,Unit,11523.08,3929370.28,Sea,Chennai,Maharashtra,297051.24
+CHI0108,2025-01-05,P008,Automobiles,Automotive,Export,China,24,Unit,14452.16,346851.84,Sea,Kolkata,Tamil Nadu,30910.8
+CHI0109,2025-11-11,P005,Gems and Jewellery,Gems,Import,China,626,Kg,1493.65,935024.9,Air,Kolkata,West Bengal,103155.08
+CHI0110,2025-10-16,P014,Solar Equipment,Energy,Export,China,724,Unit,2392.74,1732343.76,Sea,JNPT,Tamil Nadu,112999.9
+CHI0111,2025-01-16,P012,Coffee,Agriculture,Import,China,750,Kg,7.46,5595.0,Sea,Mundra,Maharashtra,341.67
+CHI0112,2025-04-11,P019,Fertilizers,Agriculture,Import,China,187,Ton,399.43,74693.41,Air,Chennai,Gujarat,5746.09
+CHI0113,2025-08-12,P005,Gems and Jewellery,Gems,Export,China,336,Kg,1800.05,604816.8,Sea,Kolkata,Gujarat,16014.09
+CHI0114,2025-01-17,P019,Fertilizers,Agriculture,Export,China,733,Ton,427.1,313064.3,Sea,JNPT,Tamil Nadu,15761.03
+CHI0115,2025-03-14,P019,Fertilizers,Agriculture,Import,China,608,Ton,303.34,184430.72,Sea,Kolkata,West Bengal,19519.83
+CHI0116,2025-04-23,P011,Tea,Agriculture,Import,China,232,Kg,5.81,1347.92,Sea,JNPT,West Bengal,42.42
+CHI0117,2025-11-10,P019,Fertilizers,Agriculture,Export,China,45,Ton,411.36,18511.2,Sea,JNPT,Gujarat,1913.78
+CHI0118,2025-12-21,P002,Pharmaceuticals,Healthcare,Export,China,335,Kg,25.31,8478.85,Land,Chennai,Maharashtra,345.98
+CHI0119,2025-10-16,P016,Plastic Products,Materials,Import,China,414,Ton,995.09,411967.26,Sea,Chennai,Maharashtra,30864.08
+CHI0120,2025-03-30,P009,Organic Chemicals,Chemicals,Import,China,365,Kg,17.7,6460.5,Sea,Kolkata,Gujarat,615.72
